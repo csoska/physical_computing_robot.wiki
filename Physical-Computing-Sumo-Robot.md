@@ -4,6 +4,7 @@ This project was for our physical computing studio class at Carnegie Mellon Univ
 # Parts
 We were provided some basic material (aruino uno, DC motors, wheels), but the rest was up to us. 
 ![](https://drive.google.com/open?id=0BzZDrMmOMgNIYmNpUmQwRGYyU3c)
+https://lh3.googleusercontent.com/4bOgD-CRUPLuxkRdRoqgH-1dnZ-OvfSjtO1mVvbWs1J5tCXeFl0uD8b-migfewq5GbPi7ydNIZ22vPg=w1920-h943
 
 We used:
 2 Arduino Uno's 
