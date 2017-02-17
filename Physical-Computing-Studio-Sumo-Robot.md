@@ -39,7 +39,8 @@ We searched the internet and found Ryan Kolk's wireless, arduino tank: https://w
 The code they used to run their tank was enough for us to run out robot, and we wouldn't have been able to do this without their instructable.
 # CODE
 ## Remote
-`/*
+```
+/*
  * If you use the serial monitor for debugging remember to ster the baud rate to 115200.
  * The modules are set to only one-way communication. That means that the controller can only transmit and the tank can only receive.
  * If you wish to change this for two-way communication there is plenty of documentation to do so on the internet and in examples.
@@ -87,8 +88,9 @@ void loop()
   data.X = analogRead(A0);
   data.Y = analogRead(A1);
   delay(100);
-}
+}```
 ## Robot
+```
 /*
  * If you use the serial monitor for debugging remember to ster the baud rate to 115200.
  * The modules are set to only one-way communication. That means that the controller can only transmit and the tank can only receive.
@@ -205,7 +207,7 @@ void loop()
     
   }
 
-}`
+}```
 This project was a terrific crash course in basic motion control through arduinos and in physical computing practices in general. Our finished products are below.
 ![](https://lh6.googleusercontent.com/dCG741_A_UIQ2a3lDDC1tAZkODZrCSfLGeTO99b1qjDefkkogI9Fc9iYcblXDxfYOLLsdk21G9jKReM=w1920-h943)
 
