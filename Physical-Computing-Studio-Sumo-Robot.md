@@ -212,12 +212,9 @@ void loop()
 ```
 This project was a terrific crash course in basic motion control through arduinos and in physical computing practices in general. Our finished products are below.
 ![](https://lh6.googleusercontent.com/Nl98AD2mBb6FveGpgTCTpzjWKDDeLyWs6I1uROuXfIwq5r7Cbb0kt2BtqrAEnh3hBVm-8h0gsf6-GZU=w1920-h943)
-![](https://lh6.googleusercontent.com/dCG741_A_UIQ2a3lDDC1tAZkODZrCSfLGeTO99b1qjDefkkogI9Fc9iYcblXDxfYOLLsdk21G9jKReM=w1920-h943)
-
-![](https://lh4.googleusercontent.com/9IuBC9h_e9B8mQ07K3Twly-2rbr2cXyeMOYsIN6f66N59MYd5_5mQ3d0EaVkauijrqoPcfRKD2qx-Kw=w1920-h943)
-
-![](https://lh4.googleusercontent.com/BU8w5cBv99y5KzE5_vhVZxjF4gVp5DF2DK-Njf6GzsZwADMwCp87IFojn5UBGREdzhSU9WMGf28EQ28=w1920-h943)
-
+![](https://lh3.googleusercontent.com/q-9aA1nzaZlUWI5BxHdztUvT6n49yE012-ZxaJO2YDcDfm3YbwK1jIEOxsxOu8EF97Q9pEfkssuQBRw=w1920-h943)
+![](https://lh3.googleusercontent.com/gM3avLVoFmjKct87_vIpYkkcjoTW7WbzQOTm3cXK3isk-Rn01xiVH18G_wbvucUN7mOzvWoc9gEBF7c=w1920-h943)
+![](https://lh5.googleusercontent.com/YKblKXPPI3dBktiQ8yCRqYZLYSEqZGRm_uABArxTo4WAHuAhfT1oFiB0iqmr8PxJO3jFHGBlF06Tw6Q=w1920-h943)
 
 
 
