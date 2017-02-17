@@ -88,7 +88,8 @@ void loop()
   data.X = analogRead(A0);
   data.Y = analogRead(A1);
   delay(100);
-}```
+}
+```
 ## Robot
 ```
 /*
