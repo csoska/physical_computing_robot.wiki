@@ -208,7 +208,8 @@ void loop()
     
   }
 
-}```
+}
+```
 This project was a terrific crash course in basic motion control through arduinos and in physical computing practices in general. Our finished products are below.
 ![](https://lh6.googleusercontent.com/dCG741_A_UIQ2a3lDDC1tAZkODZrCSfLGeTO99b1qjDefkkogI9Fc9iYcblXDxfYOLLsdk21G9jKReM=w1920-h943)
 
